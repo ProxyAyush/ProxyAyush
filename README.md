@@ -1,18 +1,18 @@
-<!-- Hero Banner -->
-<img src="./assets/banner.svg" width="100%" alt="Dr. Ayush Yadav — Founder & Owner of MedAggregator.in" />
+<!-- Animated Hero Command Center (linked so clicking never opens the raw SVG) -->
+<a href="https://medaggregator.in">
+  <img src="./assets/hero.svg" width="100%" alt="Dr. Ayush Yadav — Founder & Owner of MedAggregator.in" />
+</a>
 
 <br/><br/>
 
 <div align="center">
 
-  <!-- Profile Picture -->
   <a href="https://medaggregator.in">
-    <img src="https://images.weserv.nl/?url=https://raw.githubusercontent.com/ProxyAyush/KGMU_AI_Chatbot/main/your-profile-image.JPG&w=240&h=240&fit=cover&mask=circle&maxage=7d" width="136" height="136" alt="Dr. Ayush Yadav" />
+    <img src="https://images.weserv.nl/?url=https://raw.githubusercontent.com/ProxyAyush/KGMU_AI_Chatbot/main/your-profile-image.JPG&w=240&h=240&fit=cover&mask=circle&maxage=7d" width="132" height="132" alt="Dr. Ayush Yadav" />
   </a>
 
   <br/><br/>
 
-  <!-- Primary Links -->
   <a href="https://medaggregator.in">
     <img src="https://img.shields.io/badge/MedAggregator.in-086454?style=for-the-badge&logo=googlechrome&logoColor=2dd4bf" alt="MedAggregator.in" />
   </a>
@@ -31,36 +31,36 @@
 
   <br/><br/>
 
-  <!-- Typing Headline -->
   <a href="https://medaggregator.in">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=1100&color=2DD4BF&center=true&vCenter=true&width=680&lines=Founder+%26+Owner+of+MedAggregator.in;Doctor+%C2%B7+Software+Engineer+%C2%B7+AI+Builder;Building+Local+AI+%26+Agentic+Systems;Creator+of+Claw-Termux+%26+AEGISbot" alt="Role tagline" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=1000&color=2DD4BF&center=true&vCenter=true&width=700&lines=Founder+%26+Owner+of+MedAggregator.in;Doctor+%C2%B7+Software+Engineer+%C2%B7+AI+Builder;Building+Local+AI+%26+Agentic+Systems;Creator+of+Claw-Termux+%26+AEGISbot" alt="Role tagline" />
   </a>
 
 </div>
 
 <br/>
 
-<!-- Flagship Product Spotlight -->
+<!-- Animated Flagship Product Spotlight -->
 <a href="https://medaggregator.in">
-  <img src="./assets/medaggregator-card.svg" width="100%" alt="MedAggregator.in — INI-CET closing ranks, institute explorer, and counselling workspace" />
+  <img src="./assets/medaggregator-live.svg" width="100%" alt="MedAggregator.in — INI-CET closing ranks, institute explorer, and counselling workspace" />
 </a>
 
 <br/><br/>
-<img src="./assets/divider.svg" width="100%" alt="" />
 
-## About Me
+<a href="https://github.com/ProxyAyush">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</a>
 
-Doctor turned software engineer building **healthcare analytics platforms**, **local AI agents**, and **agentic developer tools**.
+## Live Session & Ecosystem
 
-| Area | What I'm Building |
-| :--- | :--- |
-| **Healthcare Data** | **Owner & Founder of [MedAggregator.in](https://medaggregator.in)** — INI-CET closing ranks, institute explorer & counselling workspace. |
-| **Local AI Agents** | **[AEGISbot](https://github.com/ProxyAyush/AEGISbot)** — fully local, always-listening personal AI agent across Android, iOS & Desktop. |
-| **Developer Tooling** | **[Claw-Termux](https://github.com/ProxyAyush/Claw-Termux)** & **[Antigravity Fusion Plugin](https://github.com/ProxyAyush/antigravity-fusion-plugin)** — agentic CLI & multi-model fusion tools. |
-| **Systems & Research** | **NeuroGliaOS** (AI-native NixOS-based OS) & **[X-Exam](https://github.com/ProxyAyush/X-exam-llm)** (adversarial reasoning for LLM reliability). |
+<a href="https://github.com/ProxyAyush?tab=repositories">
+  <img src="./assets/live-terminal.svg" width="100%" alt="Live animated terminal and ecosystem network graph" />
+</a>
 
-<br/>
-<img src="./assets/divider.svg" width="100%" alt="" />
+<br/><br/>
+
+<a href="https://github.com/ProxyAyush">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</a>
 
 ## Featured Projects
 
@@ -87,7 +87,10 @@ Doctor turned software engineer building **healthcare analytics platforms**, **l
 | **IKOKI** | MicroPDF SaaS for efficient document processing and extraction. | ![Ongoing](https://img.shields.io/badge/BUILDING-9e6a03?style=flat-square) |
 
 <br/>
-<img src="./assets/divider.svg" width="100%" alt="" />
+
+<a href="https://github.com/ProxyAyush">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</a>
 
 ## Tech Stack
 
@@ -95,61 +98,92 @@ Doctor turned software engineer building **healthcare analytics platforms**, **l
 
 **Languages**
 <br/>
-<img src="https://skillicons.dev/icons?i=kotlin,java,python,javascript,typescript,cpp,c,nix&theme=dark&perline=8" alt="Languages" />
+<a href="https://github.com/ProxyAyush?tab=repositories">
+  <img src="https://skillicons.dev/icons?i=kotlin,java,python,javascript,typescript,cpp,c,nix&theme=dark&perline=8" alt="Languages" />
+</a>
 
 <br/><br/>
 
 **Mobile & AI**
 <br/>
-<img src="https://skillicons.dev/icons?i=androidstudio,tensorflow,pytorch,opencv&theme=dark&perline=4" alt="Mobile & AI" />
+<a href="https://github.com/ProxyAyush?tab=repositories">
+  <img src="https://skillicons.dev/icons?i=androidstudio,tensorflow,pytorch,opencv&theme=dark&perline=4" alt="Mobile & AI" />
+</a>
 <br/>
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-161b22?style=for-the-badge&logo=jetpackcompose&logoColor=4285F4)
-![Gemini AI](https://img.shields.io/badge/Gemini_AI-161b22?style=for-the-badge&logo=googlegemini&logoColor=58a6ff)
-![Groq](https://img.shields.io/badge/Groq-161b22?style=for-the-badge&logo=groq&logoColor=f55036)
+<a href="https://github.com/ProxyAyush?tab=repositories">
+  <img src="https://img.shields.io/badge/Jetpack_Compose-161b22?style=for-the-badge&logo=jetpackcompose&logoColor=4285F4" alt="Jetpack Compose" />
+</a>
+<a href="https://github.com/ProxyAyush?tab=repositories">
+  <img src="https://img.shields.io/badge/Gemini_AI-161b22?style=for-the-badge&logo=googlegemini&logoColor=58a6ff" alt="Gemini AI" />
+</a>
+<a href="https://github.com/ProxyAyush?tab=repositories">
+  <img src="https://img.shields.io/badge/Groq-161b22?style=for-the-badge&logo=groq&logoColor=f55036" alt="Groq" />
+</a>
 
 <br/><br/>
 
 **Tools & Platforms**
 <br/>
-<img src="https://skillicons.dev/icons?i=firebase,cloudflare,gcp,git,github,vscode,gradle,linux&theme=dark&perline=8" alt="Tools & Platforms" />
+<a href="https://github.com/ProxyAyush?tab=repositories">
+  <img src="https://skillicons.dev/icons?i=firebase,cloudflare,gcp,git,github,vscode,gradle,linux&theme=dark&perline=8" alt="Tools & Platforms" />
+</a>
 
 </div>
 
 <br/>
-<img src="./assets/divider.svg" width="100%" alt="" />
+
+<a href="https://github.com/ProxyAyush">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</a>
 
 ## GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ProxyAyush&show_icons=true&bg_color=0d1117&border_color=30363d&border_radius=12&title_color=58a6ff&icon_color=2dd4bf&text_color=e6edf3&count_private=true" height="172" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ProxyAyush&layout=compact&bg_color=0d1117&border_color=30363d&border_radius=12&title_color=58a6ff&text_color=e6edf3" height="172" alt="Top Languages" />
+<a href="https://github.com/ProxyAyush">
+  <img src="https://github-readme-stats.vercel.app/api?username=ProxyAyush&show_icons=true&bg_color=0d1117&border_color=30363d&border_radius=12&title_color=58a6ff&icon_color=2dd4bf&text_color=e6edf3&count_private=true" height="172" alt="GitHub Stats" />
+</a>
+<a href="https://github.com/ProxyAyush?tab=repositories">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ProxyAyush&layout=compact&bg_color=0d1117&border_color=30363d&border_radius=12&title_color=58a6ff&text_color=e6edf3" height="172" alt="Top Languages" />
+</a>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=ProxyAyush&background=0d1117&border=30363d&stroke=30363d&ring=2dd4bf&fire=2dd4bf&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e&border_radius=12" alt="GitHub Streak" />
+<a href="https://github.com/ProxyAyush">
+  <img src="https://streak-stats.demolab.com?user=ProxyAyush&background=0d1117&border=30363d&stroke=30363d&ring=2dd4bf&fire=2dd4bf&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e&border_radius=12" alt="GitHub Streak" />
+</a>
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ProxyAyush&theme=github_dark" width="92%" alt="Contribution Timeline" />
+<a href="https://github.com/ProxyAyush">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ProxyAyush&theme=github_dark" width="92%" alt="Contribution Timeline" />
+</a>
 
 </div>
 
 <br/>
-<img src="./assets/divider.svg" width="100%" alt="" />
+
+<a href="https://github.com/ProxyAyush">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</a>
 
 ## Contribution Snake
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProxyAyush/ProxyAyush/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ProxyAyush/ProxyAyush/output/github-snake.svg" />
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/ProxyAyush/ProxyAyush/output/github-snake-dark.svg" width="95%" />
-  </picture>
+  <a href="https://github.com/ProxyAyush">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProxyAyush/ProxyAyush/output/github-snake-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ProxyAyush/ProxyAyush/output/github-snake.svg" />
+      <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/ProxyAyush/ProxyAyush/output/github-snake-dark.svg" width="95%" />
+    </picture>
+  </a>
 </div>
 
 <br/>
-<img src="./assets/divider.svg" width="100%" alt="" />
+
+<a href="https://github.com/ProxyAyush">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</a>
 
 ## Connect
 
@@ -178,4 +212,6 @@ Doctor turned software engineer building **healthcare analytics platforms**, **l
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=96&color=0:0d1117,50:0c1d1c,100:086454&section=footer" width="100%" alt="" />
+<a href="https://medaggregator.in">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=96&color=0:0d1117,50:0c1d1c,100:086454&section=footer" width="100%" alt="" />
+</a>

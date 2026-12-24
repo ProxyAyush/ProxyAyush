@@ -1,12 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="4" viewBox="0 0 1200 4">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="6" viewBox="0 0 1200 6" role="img" aria-label="Animated section divider">
   <defs>
-    <linearGradient id="div" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#30363d" stop-opacity="0"/>
-      <stop offset="22%" stop-color="#30363d" stop-opacity="0.9"/>
-      <stop offset="50%" stop-color="#2dd4bf" stop-opacity="0.85"/>
-      <stop offset="78%" stop-color="#58a6ff" stop-opacity="0.7"/>
-      <stop offset="100%" stop-color="#30363d" stop-opacity="0"/>
+    <linearGradient id="pulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#2dd4bf" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#58a6ff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
     </linearGradient>
+    <clipPath id="dc">
+      <rect x="0" y="2" width="1200" height="2" rx="1"/>
+    </clipPath>
   </defs>
-  <rect x="0" y="1" width="1200" height="2" rx="1" fill="url(#div)"/>
+  <rect x="0" y="2" width="1200" height="2" rx="1" fill="#21262d"/>
+  <g clip-path="url(#dc)">
+    <rect x="-360" y="2" width="360" height="2" fill="url(#pulse)">
+      <animate attributeName="x" values="-360;1200" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
 </svg>

@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="MedAggregator.in — Live INI-CET counselling workspace owned by Dr. Ayush Yadav">
+  <defs>
+    <linearGradient id="mbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1016"/>
+      <stop offset="55%" stop-color="#0a1b19"/>
+      <stop offset="100%" stop-color="#073129"/>
+    </linearGradient>
+    <linearGradient id="mbar" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#086454"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <linearGradient id="mscan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2dd4bf" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mbordersweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2dd4bf" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="mglow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <path id="trendPath" d="M 0 66 L 26 52 L 52 56 L 78 36 L 104 42 L 130 22 L 156 26 L 182 8"/>
+    <clipPath id="mclip">
+      <rect x="1" y="1" width="1198" height="218" rx="18" ry="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#mclip)">
+    <rect width="1200" height="220" fill="url(#mbg)"/>
+
+    <!-- Ambient pulsing halo behind analytics -->
+    <circle cx="1010" cy="110" r="160" fill="#086454" fill-opacity="0.2">
+      <animate attributeName="r" values="145;185;145" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="fill-opacity" values="0.16;0.3;0.16" dur="5s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Diagonal sweep shimmer -->
+    <rect x="-240" y="0" width="220" height="220" fill="url(#mscan)">
+      <animate attributeName="x" values="-240;1260" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Top glowing scanner line -->
+    <rect x="-280" y="0" width="280" height="3" fill="url(#mbordersweep)">
+      <animate attributeName="x" values="-280;1200" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Official MedAggregator Mark with breathing halo -->
+    <g transform="translate(44, 52)">
+      <rect x="-6" y="-6" width="128" height="128" rx="28" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.5">
+        <animate attributeName="opacity" values="0.15;0.65;0.15" dur="3s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="0" y="0" width="116" height="116" rx="24" fill="#086454" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="1.5"/>
+      <g transform="translate(18, 21) scale(0.445)" fill="#ffffff">
+        <path d="M0 74.3V10Q0 .3 10 .3H46Q52 .3 55.8 5.4L86.3 43Q89 46.1 91.7 43L122 5.4Q126 .3 132 .3H168Q178 .3 178 10V66H110Q105.6 66 103.9 70L93 96.5 74.3 50.5C72.4 46.1 66.5 46.1 64.8 50.5L54 74.3Z"/>
+        <path d="M0 85H56.8Q60.9 85 62.4 81.4L69.4 65.8 88 111.4C89.7 115.8 96.1 115.8 97.9 111.4L113.1 76.9H178V161Q178 170 169 170H145Q136 170 136 161V87.2L111.6 118.4Q110 120.4 110 123V161Q110 170 101 170H77Q67.8 170 67.8 161V123Q67.8 120.4 66.2 118.4L42 88V161Q42 170 33 170H9Q0 170 0 161Z"/>
+        <path d="M0 85H39.6L42 88V98H0ZM143.4 76.9H178V161Q178 170 169 170H145Q136 170 136 161V87.2Z"/>
+      </g>
+    </g>
+
+    <!-- Title + Badges -->
+    <text x="190" y="76" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.6" fill="#f0f6fc">MedAggregator.in</text>
+
+    <g transform="translate(498, 50)">
+      <rect width="148" height="28" rx="14" fill="#086454" fill-opacity="0.75" stroke="#2dd4bf" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="74" y="18.2" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8" fill="#e6fffa">OWNER &amp; FOUNDER</text>
+    </g>
+
+    <g transform="translate(658, 50)">
+      <rect width="78" height="28" rx="14" fill="#0d1117" stroke="#2ea043" stroke-opacity="0.85" stroke-width="1"/>
+      <circle cx="18" cy="14" r="4" fill="#3fb950"/>
+      <circle cx="18" cy="14" r="4" fill="none" stroke="#3fb950" stroke-width="1.2">
+        <animate attributeName="r" values="4;11" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.85;0" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="46" y="18.2" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.7" fill="#7ee787">LIVE</text>
+    </g>
+
+    <!-- Copy -->
+    <text x="190" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16.5" fill="#c9d1d9">
+      INI-CET counselling workspace — compare published closing ranks, seat counts,
+    </text>
+    <text x="190" y="138" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16.5" fill="#c9d1d9">
+      stipends, and fees by admission session, specialty, round, and seat category.
+    </text>
+
+    <!-- Feature pills -->
+    <g transform="translate(190, 158)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">
+      <rect x="0" y="0" width="166" height="28" rx="7" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="83" y="18" text-anchor="middle" fill="#9ecbff">INI-CET Closing Ranks</text>
+
+      <rect x="178" y="0" width="144" height="28" rx="7" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="250" y="18" text-anchor="middle" fill="#9ecbff">Institute Explorer</text>
+
+      <rect x="334" y="0" width="150" height="28" rx="7" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="409" y="18" text-anchor="middle" fill="#9ecbff">Choice Shortlists</text>
+    </g>
+
+    <!-- Living animated analytics chart + trendline on right -->
+    <g transform="translate(920, 38)">
+      <!-- Equalizer/rank bars breathing smoothly -->
+      <rect x="2" y="42" width="14" height="36" rx="4" fill="#086454" opacity="0.7">
+        <animate attributeName="y" values="42;26;42" dur="2.8s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="36;52;36" dur="2.8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="28" y="28" width="14" height="50" rx="4" fill="url(#mbar)" opacity="0.85">
+        <animate attributeName="y" values="28;44;18;28" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="50;34;60;50" dur="3.4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="54" y="34" width="14" height="44" rx="4" fill="#086454" opacity="0.8">
+        <animate attributeName="y" values="34;16;34" dur="3.1s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="44;62;44" dur="3.1s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="80" y="16" width="14" height="62" rx="4" fill="url(#mbar)">
+        <animate attributeName="y" values="16;32;10;16" dur="2.6s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="62;46;68;62" dur="2.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="106" y="26" width="14" height="52" rx="4" fill="#086454" opacity="0.85">
+        <animate attributeName="y" values="26;14;34;26" dur="3.7s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="52;64;44;52" dur="3.7s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="132" y="12" width="14" height="66" rx="4" fill="url(#mbar)">
+        <animate attributeName="y" values="12;26;12" dur="2.9s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="66;52;66" dur="2.9s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="158" y="20" width="14" height="58" rx="4" fill="#2dd4bf" opacity="0.9">
+        <animate attributeName="y" values="20;6;28;20" dur="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="58;72;50;58" dur="3.2s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Baseline -->
+      <line x1="-6" y1="80" x2="188" y2="80" stroke="#30363d" stroke-width="1"/>
+
+      <!-- Animated trend line overlay with glowing runner dot -->
+      <use href="#trendPath" fill="none" stroke="#9ecbff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+      <circle r="4" fill="#e6fffa" filter="url(#mglow)">
+        <animateMotion dur="3.6s" repeatCount="indefinite">
+          <mpath href="#trendPath"/>
+        </animateMotion>
+      </circle>
+    </g>
+
+    <!-- Animated pulsing CTA button -->
+    <g transform="translate(912, 146)">
+      <rect width="244" height="42" rx="11" fill="#086454" stroke="#2dd4bf" stroke-width="1.2">
+        <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="2.4s" repeatCount="indefinite"/>
+      </rect>
+      <text x="122" y="26.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#f0fdfa">Visit medaggregator.in  ↗</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="218" rx="18" ry="18" fill="none" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="1.5"/>
+</svg>

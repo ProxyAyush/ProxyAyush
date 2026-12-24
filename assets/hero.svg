@@ -1,0 +1,270 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Dr. Ayush Yadav — Founder and Owner of MedAggregator.in, animated hero">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b12">
+        <animate attributeName="stop-color" values="#070b12;#0a111c;#070b12" dur="10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="52%" stop-color="#0c1522">
+        <animate attributeName="stop-color" values="#0c1522;#0a1f24;#0c1522" dur="10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#06221e">
+        <animate attributeName="stop-color" values="#06221e;#09322c;#06221e" dur="10s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <radialGradient id="glowBlue" cx="18%" cy="22%" r="52%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+      <animate attributeName="cx" values="18%;28%;18%" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="22%;34%;22%" dur="9s" repeatCount="indefinite"/>
+    </radialGradient>
+
+    <radialGradient id="glowTeal" cx="84%" cy="54%" r="48%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#086454" stop-opacity="0"/>
+      <animate attributeName="cx" values="84%;76%;84%" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="54%;42%;54%" dur="13s" repeatCount="indefinite"/>
+    </radialGradient>
+
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.3"/>
+      <stop offset="50%" stop-color="#2dd4bf" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0.3"/>
+    </linearGradient>
+
+    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2dd4bf" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="ecgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#58a6ff" stop-opacity="0.5"/>
+      <stop offset="65%" stop-color="#2dd4bf" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <linearGradient id="shimmerText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f0f6fc"/>
+      <stop offset="40%" stop-color="#f0f6fc"/>
+      <stop offset="50%" stop-color="#79f2e0">
+        <animate attributeName="offset" values="-0.2;1.2" dur="5.5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="60%" stop-color="#f0f6fc"/>
+      <stop offset="100%" stop-color="#f0f6fc"/>
+    </linearGradient>
+
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Drifting dot-grid pattern -->
+    <pattern id="dotGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#8b949e" fill-opacity="0.16"/>
+      <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="32 32" dur="14s" repeatCount="indefinite"/>
+    </pattern>
+
+    <!-- ECG waveform path definition -->
+    <path id="ecgPath" d="M 40 318 L 280 318 L 304 304 L 320 326 L 338 318 L 410 318 L 426 336 L 450 264 L 474 348 L 494 302 L 512 318 L 620 318 L 642 304 L 664 318 L 790 318 L 806 334 L 830 268 L 854 346 L 874 300 L 892 318 L 1160 318"/>
+
+    <clipPath id="frameClip">
+      <rect x="1" y="1" width="1198" height="358" rx="18" ry="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Living background -->
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect width="1200" height="360" fill="url(#dotGrid)"/>
+    <rect width="1200" height="360" fill="url(#glowBlue)"/>
+    <rect width="1200" height="360" fill="url(#glowTeal)"/>
+
+    <!-- Ambient sweeping light beam -->
+    <rect x="-260" y="0" width="240" height="360" fill="url(#scanBeam)">
+      <animate attributeName="x" values="-260;1260" dur="8s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Ambient floating particle field -->
+    <g fill="#2dd4bf">
+      <circle cx="110" cy="340" r="1.8" opacity="0">
+        <animate attributeName="cy" values="340;30" dur="9s" begin="0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.7;0.7;0" dur="9s" begin="0s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="260" cy="350" r="2.2" fill="#58a6ff" opacity="0">
+        <animate attributeName="cy" values="350;20" dur="12s" begin="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.6;0.6;0" dur="12s" begin="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="440" cy="340" r="1.5" opacity="0">
+        <animate attributeName="cy" values="340;40" dur="10s" begin="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.55;0.55;0" dur="10s" begin="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="620" cy="350" r="2" fill="#58a6ff" opacity="0">
+        <animate attributeName="cy" values="350;15" dur="11s" begin="0.7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.65;0.65;0" dur="11s" begin="0.7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="770" cy="340" r="1.6" opacity="0">
+        <animate attributeName="cy" values="340;25" dur="8.5s" begin="4.1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.7;0.7;0" dur="8.5s" begin="4.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="940" cy="350" r="2.4" opacity="0">
+        <animate attributeName="cy" values="350;20" dur="13s" begin="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.5;0.5;0" dur="13s" begin="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1090" cy="340" r="1.8" fill="#58a6ff" opacity="0">
+        <animate attributeName="cy" values="340;35" dur="9.5s" begin="5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.65;0.65;0" dur="9.5s" begin="5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="190" cy="340" r="1.4" opacity="0">
+        <animate attributeName="cy" values="340;60" dur="7.5s" begin="2.9s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.45;0.45;0" dur="7.5s" begin="2.9s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="530" cy="340" r="1.6" opacity="0">
+        <animate attributeName="cy" values="340;10" dur="10.5s" begin="6.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.5;0.5;0" dur="10.5s" begin="6.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="860" cy="350" r="1.5" fill="#7ee787" opacity="0">
+        <animate attributeName="cy" values="350;45" dur="8s" begin="1.1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.6;0.6;0" dur="8s" begin="1.1s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Orbital HUD / Radar on right side -->
+    <g transform="translate(970, 152)">
+      <!-- Subtle radar backdrop circle -->
+      <circle r="118" fill="#086454" fill-opacity="0.08" stroke="#2dd4bf" stroke-opacity="0.16" stroke-width="1"/>
+
+      <!-- Rotating radar sweep wedge -->
+      <g>
+        <path d="M 0 0 L 0 -116 A 116 116 0 0 1 82 -82 Z" fill="#2dd4bf" fill-opacity="0.09"/>
+        <line x1="0" y1="0" x2="0" y2="-116" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="1.5"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Outer dashed ring rotating clockwise -->
+      <circle r="106" fill="none" stroke="#58a6ff" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="10 14">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Middle segmented ring counter-rotating -->
+      <circle r="78" fill="none" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="28 18 8 18">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="14s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Inner dotted ring -->
+      <circle r="50" fill="none" stroke="#9ecbff" stroke-opacity="0.4" stroke-width="1.2" stroke-dasharray="3 9">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Orbiting nodes -->
+      <g>
+        <circle cx="106" cy="0" r="14" fill="#0d1117" stroke="#2dd4bf" stroke-width="1.5"/>
+        <text x="106" y="4" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="700" fill="#2dd4bf">
+          MD
+          <animateTransform attributeName="transform" type="rotate" from="0 106 0" to="-360 106 0" dur="18s" repeatCount="indefinite"/>
+        </text>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+      </g>
+      <g>
+        <circle cx="-106" cy="0" r="14" fill="#0d1117" stroke="#58a6ff" stroke-width="1.5"/>
+        <text x="-106" y="4" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="700" fill="#58a6ff">
+          AI
+          <animateTransform attributeName="transform" type="rotate" from="0 -106 0" to="-360 -106 0" dur="18s" repeatCount="indefinite"/>
+        </text>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+      </g>
+      <g>
+        <circle cx="0" cy="-78" r="12" fill="#0d1117" stroke="#7ee787" stroke-width="1.5"/>
+        <text x="0" y="-74.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="8.5" font-weight="700" fill="#7ee787">
+          OS
+          <animateTransform attributeName="transform" type="rotate" from="0 0 -78" to="360 0 -78" dur="12s" repeatCount="indefinite"/>
+        </text>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="12s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Pulsing central core -->
+      <circle r="18" fill="#086454" stroke="#2dd4bf" stroke-width="2" filter="url(#glow)"/>
+      <circle r="18" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.8">
+        <animate attributeName="r" values="18;40" dur="2.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="0" y="4.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="800" fill="#e6fffa">MA</text>
+    </g>
+
+    <!-- Live ECG Waveform + Traveling Glowing Pulse -->
+    <use href="#ecgPath" fill="none" stroke="url(#ecgGrad)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+    <use href="#ecgPath" fill="none" stroke="#2dd4bf" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"
+         stroke-dasharray="140 1200" filter="url(#glow)">
+      <animate attributeName="stroke-dashoffset" from="140" to="-1200" dur="4.2s" repeatCount="indefinite"/>
+    </use>
+    <circle r="5" fill="#e6fffa" filter="url(#softGlow)">
+      <animateMotion dur="4.2s" repeatCount="indefinite" rotate="auto">
+        <mpath href="#ecgPath"/>
+      </animateMotion>
+    </circle>
+
+    <!-- Top status eyebrow pill with live radar ping -->
+    <g transform="translate(56, 46)">
+      <rect width="332" height="30" rx="15" fill="#0d1117" fill-opacity="0.8" stroke="#30363d" stroke-width="1"/>
+      <circle cx="18" cy="15" r="4" fill="#3fb950">
+        <animate attributeName="opacity" values="1;0.4;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="18" cy="15" r="4" fill="none" stroke="#3fb950" stroke-width="1.2">
+        <animate attributeName="r" values="4;11" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.8;0" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="34" y="19.5" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.9" fill="#9ecbff">LIVE · MEDAGGREGATOR.IN</text>
+    </g>
+
+    <!-- Main shimmering heading -->
+    <text x="56" y="142" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.4" fill="url(#shimmerText)">Dr. Ayush Yadav</text>
+
+    <!-- Subtitle -->
+    <text x="56" y="180" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="400" fill="#c9d1d9">
+      Founder &amp; Owner of <tspan font-weight="700" fill="#2dd4bf">MedAggregator.in</tspan>
+    </text>
+    <text x="56" y="208" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16.5" fill="#8b949e">
+      Doctor  ·  Software Engineer  ·  Local AI &amp; Agentic Systems Builder
+    </text>
+
+    <!-- Interactive-looking animated pills -->
+    <g transform="translate(56, 234)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">
+      <rect x="0" y="0" width="154" height="32" rx="8" fill="#086454" fill-opacity="0.55" stroke="#2dd4bf" stroke-opacity="0.7" stroke-width="1">
+        <animate attributeName="stroke-opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/>
+      </rect>
+      <text x="77" y="20.5" text-anchor="middle" fill="#e6fffa">MedAggregator.in ↗</text>
+
+      <rect x="166" y="0" width="102" height="32" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="217" y="20.5" text-anchor="middle" fill="#c9d1d9">AEGISbot</text>
+
+      <rect x="280" y="0" width="122" height="32" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="341" y="20.5" text-anchor="middle" fill="#c9d1d9">Claw-Termux</text>
+
+      <rect x="414" y="0" width="96" height="32" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="462" y="20.5" text-anchor="middle" fill="#c9d1d9">RankLab</text>
+    </g>
+
+    <!-- Handle top right -->
+    <text x="1148" y="64" text-anchor="end" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" fill="#8b949e">@ProxyAyush</text>
+
+    <!-- Animated flowing bottom accent line -->
+    <rect x="0" y="355" width="1200" height="5" fill="#161b22"/>
+    <rect x="-320" y="355" width="420" height="5" fill="url(#accentBar)">
+      <animate attributeName="x" values="-420;1200" dur="4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="358" rx="18" ry="18" fill="none" stroke="#30363d" stroke-width="1.5"/>
+</svg>
